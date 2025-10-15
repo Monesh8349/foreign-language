@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Foreign Languages by Continent</title>
+  <style>
+    /* General Styles */
+    body {
+      font-family: 'Poppins', Arial, sans-serif;
+      background: linear-gradient(135deg, #ffe3f2, #e0f7ff);
+      color: #222;
+      padding: 20px;
+      margin: 0;
+      transition: background 0.5s;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 40px;
+      font-size: 32px;
+      color: #ff6f91;
+      text-shadow: 1px 1px 5px rgba(0,0,0,0.2);
+      animation: fadeInDown 1s ease forwards;
+    }
+
+    h2 {
+      font-size: 22px;
+      margin: 25px 0 15px;
+      color: #ff758f;
+      position: relative;
+    }
+
+    h2::after {
+      content: '';
+      display: block;
+      width: 60px;
+      height: 3px;
+      background: #ff758f;
+      margin-top: 5px;
+      border-radius: 3px;
+    }
+
+    /* Card container */
+    .card-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      margin-bottom: 40px;
+      justify-content: center;
+    }
+
+    /* Card styles */
+    .card {
+      width: 250px;
+      background: linear-gradient(145deg, #ffffff, #ffeef7);
+      border-radius: 15px;
+      overflow: hidden;
+      text-align: left;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      display: flex;
+      flex-direction: column;
+      cursor: pointer;
+      position: relative;
+      overflow: hidden;
+      animation: fadeInUp 1s ease forwards;
+    }
+
+    .card:hover {
+      transform: translateY(-10px) scale(1.05);
+      box-shadow: 0 15px 25px rgba(0,0,0,0.2);
+    }
+
+    .card img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+      border-bottom: 2px solid #ffb6c1;
+      transition: transform 0.5s ease;
+    }
+
+    .card:hover img {
+      transform: scale(1.1);
+    }
+
+    .card h3 {
+      padding: 12px 10px;
+      font-size: 18px;
+      margin: 0;
+      background: #ffe3f2;
+      color: #d63384;
+      border-bottom: 1px solid #ffc6d8;
+      text-align: center;
+    }
+
+    .card p {
+      padding: 10px;
+      font-size: 14px;
+      line-height: 1.4;
+      color: #444;
+    }
+
+    .no-image {
+      background: #ffd6e8;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 150px;
+      color: #b94d8a;
+      font-weight: bold;
+      font-size: 16px;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      margin-top: 50px;
+      font-size: 14px;
+      color: #777;
+    }
+
+    /* Animations */
+    @keyframes fadeInUp {
+      0% { opacity: 0; transform: translateY(20px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeInDown {
+      0% { opacity: 0; transform: translateY(-20px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+
+
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-8px); }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🌍 Foreign Languages by Continent</h1>
+
+  <!-- Asia -->
+  <section>
+    <h2>🌏 Asia</h2>
+    <div class="card-container">
+      <div class="card">
+        <img src="chinese.jpg" alt="Chinese">
+        <h3>Chinese</h3>
+        <p>One of the oldest languages in the world, spoken in China and Taiwan. Important in business & tech.</p>
+      </div>
+      <div class="card">
+        <img src="japanese.jpg" alt="Japanese">
+        <h3>Japanese</h3>
+        <p>National language of Japan, widely used in tech, automobiles, and culture worldwide.</p>
+      </div>
+      <div class="card">
+        <img src="korean.jpg" alt="Korean">
+        <h3>Korean</h3>
+        <p>Spoken in North & South Korea. Popular globally via K-pop, entertainment, and IT sectors.</p>
+      </div>
+      <div class="card">
+        <img src="arabic.jpg" alt="Arabic">
+        <h3>Arabic</h3>
+        <p>Spoken across Middle East & North Africa. Valuable in diplomacy & international relations.</p>
+      </div>
+      <div class="card">
+        <div class="no-image"><p>No Image</p></div>
+        <h3>Persian</h3>
+        <p>Also called Farsi, spoken mainly in Iran. Rich literary and historical significance.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Europe -->
+  <section>
+    <h2>🌍 Europe</h2>
+    <div class="card-container">
+      <div class="card">
+        <img src="english.jpg" alt="English">
+        <h3>English</h3>
+        <p>Most widely spoken second language globally. Primary language for science & communication.</p>
+      </div>
+      <div class="card">
+        <img src="french.jpg" alt="French">
+        <h3>French</h3>
+        <p>Spoken in 29+ countries. Key in diplomacy, culture, and tourism.</p>
+      </div>
+      <div class="card">
+        <img src="german.jpg" alt="German">
+        <h3>German</h3>
+        <p>Most spoken native language in Europe. Important in engineering, science & business.</p>
+      </div>
+      <div class="card">
+        <img src="italian.jpg" alt="Italian">
+        <h3>Italian</h3>
+        <p>Spoken in Italy & Switzerland. Studied for art, fashion & history.</p>
+      </div>
+      <div class="card">
+        <img src="spanish.jpg" alt="Spanish">
+        <h3>Spanish</h3>
+        <p>Top 5 globally spoken languages. Official in Spain & most Latin American countries.</p>
+      </div>
+      <!-- <div class="card">
+        <img src="portuguese.jpg" alt="Portuguese">
+        <h3>Portuguese</h3>
+        <p>Official in Portugal & Brazil. Key for cultural & trade relations.</p>
+      </div> -->
+    </div>
+  </section>
+
+  <!-- America -->
+  <section>
+    <h2>🌎 America</h2>
+    <div class="card-container">
+      <div class="card">
+        <img src="english-usa.jpg" alt="English USA">
+        <h3>English (USA)</h3>
+        <p>Global standard in media, tech & research. Widely spoken in USA & Canada.</p>
+      </div>
+      <div class="card">
+        <img src="spanish-latin.jpg" alt="Spanish Latin America">
+        <h3>Spanish (Latin)</h3>
+        <p>Unique accents & vocabulary. Major language for travel & business in Latin America.</p>
+      </div>
+      <div class="card">
+        <img src="portuguese-brazil.jpg" alt="Portuguese Brazil">
+        <h3>Portuguese (Brazil)</h3>
+        <p>Spoken by 200M+ people. Important for trade, tourism & culture.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Africa -->
+  <section>
+    <h2>🌍 Africa</h2>
+    <div class="card-container">
+      <div class="card">
+        <img src="swahili.jpg" alt="Swahili">
+        <h3>Swahili</h3>
+        <p>Spoken in East Africa, especially Kenya & Tanzania. Vital in trade & culture.</p>
+      </div>
+      <div class="card">
+        <img src="arabic-africa.jpg" alt="Arabic Africa">
+        <h3>Arabic (Africa)</h3>
+        <p>Spoken in North Africa. Crucial for international business & culture.</p>
+      </div>
+      <div class="card">
+        <div class="no-image"><p>No Image</p></div>
+        <h3>Amharic</h3>
+        <p>Official language of Ethiopia. One of the oldest Semitic languages still in use.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Oceania -->
+  <section>
+    <h2>🌊 Oceania</h2>
+    <div class="card-container">
+      <div class="card">
+        <img src="english-aus.jpg" alt="English Australia">
+        <h3>English (Australia)</h3>
+        <p>Primary language of Australia. Important for education, tourism & research.</p>
+      </div>
+      <div class="card">
+        <div class="no-image"><p>No Image</p></div>
+        <h3>Maori</h3>
+        <p>Indigenous language of New Zealand. Holds cultural & historical importance.</p>
+      </div>
+      <div class="card">
+        <div class="no-image"><p>No Image</p></div>
+        <h3>Fijian</h3>
+        <p>Spoken in Fiji & nearby islands. Important part of Pacific Islander heritage.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 Foreign Languages | Academic Resource 🌎
+  </footer>
+
+</body>
+</html>
